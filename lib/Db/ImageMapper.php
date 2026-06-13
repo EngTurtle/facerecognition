@@ -273,7 +273,7 @@ class ImageMapper extends QBMapper {
 	 *
 	 * @return void
 	 */
-	public function imageProcessed(Image $image, array $faces, int $duration, \Exception $e = null): void {
+	public function imageProcessed(Image $image, array $faces, int $duration, ?\Exception $e = null): void {
 		$this->db->beginTransaction();
 		try {
 			// Update image itself
